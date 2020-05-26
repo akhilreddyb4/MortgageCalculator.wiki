@@ -33,8 +33,8 @@ Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calcu
 Formula for Total Mortgage Cost:
 1) When Annual Interest Rate!= 0
 Total Mortgage Cost = amount * monthlyRate * periodInMonths / (1 - Math.pow(1 + monthlyRate, -periodInMonths))
-where periodInMonths=periodInYears*12
-monthlyRate=AnnualIntrestRate/12*100
+where periodInMonths=periodInYearsx12
+monthlyRate=AnnualIntrestRate/1200
 
 2) When Annual Interest Rate =0
  Total Mortgage Cost= amount 
