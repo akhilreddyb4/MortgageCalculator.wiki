@@ -30,6 +30,15 @@ When user opens google.com and type "Google Mortgage Calculator" in the search b
 and clicks on Google search button
 Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calculator 
 
+Formula for Total Mortgage Cost:
+1) When Annual Interest Rate!= 0
+Total Mortgage Cost = amount * monthlyRate * periodInMonths / (1 - Math.pow(1 + monthlyRate, -periodInMonths))
+where periodInMonths=periodInYears*12
+monthlyRate=AnnualIntrestRate/12*100
+
+2) When Annual Interest Rate =0
+ Total Mortgage Cost= amount 
+
 | Test Case No|Test Step     | Expected Result |
 | ----| ------------- |-------------|
 | 1|1)Enter "Google Mortgage Calculator" in the google search bar and click on google search button  | User should be able to see Mortgage Calculator application on the screen and Monthly Cost tab is selected by default and options only related to Monthly Cost tab like Mortgage amount,Interest rate, Mortgage period,Total cost of mortgage, monthly payments are displayed |
