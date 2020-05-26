@@ -38,11 +38,16 @@ where periodInMonths=periodInYearsx12
 monthlyRate=AnnualIntrestRate/1200
 
 2) When Annual Interest Rate =0
- Total Mortgage Cost= amount 
+ 
+Total Mortgage Cost= amount 
 
 | Test Case No|Test Step     | Expected Result |
 | ----| ------------- |-------------|
-| 1|1)Enter "Google Mortgage Calculator" in the google search bar and click on google search button  | User should be able to see Mortgage Calculator application on the screen and Monthly Cost tab is selected by default and options only related to Monthly Cost tab like Mortgage amount,Interest rate, Mortgage period,Total cost of mortgage, monthly payments are displayed |
+| 1|1)Enter any four digit value for mortgage amount | User should be able to see that entered value is displayed under Mortgage amount |
+| |2)Enter any two digit value for interest rate | User should be able to see that entered value is displayed under Interest rate |
+| |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| |  | User should be able to see that total cost mortgage and monthly payments value are calculated acoording to Formula 1 and  displayed  |
+| |3)Select any value for the mortgage period  | User should be able to see that slected value is displayed under Interest rate |
 | 2|1)Open Google Mortgage calculator application and Click on Maximum loan tab  | User should be able to see that Maximum loan Cost tab is selected and options only related to Maximum tab like Monthly payments,Interest rate, Mortgage period, Total cost of mortgage, borrow amount are displayed  |
 
 
