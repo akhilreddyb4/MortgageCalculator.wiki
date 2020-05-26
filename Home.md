@@ -52,45 +52,45 @@ monthlyRate=AnnualIntrestRate/1200
  
 Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 12
 
-| Test Case No|Test Step     | Expected Result |
-| ----| ------------- |-------------|
-| 1|1)Enter any four digit value for mortgage amount | User should be able to see that entered value is displayed under Mortgage amount |
+| Test Case No|Test Case Description |Test Step     | Expected Result |
+| ----| ------------- |-------------| ------------- |
+| 1|mortgage amount >interest rate|1)Enter any four digit value for mortgage amount | User should be able to see that entered value is displayed under Mortgage amount |
 | |2)Enter any two digit value for interest rate | User should be able to see that entered value is displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments value are calculated according to Formula 1 and  displayed  |
-| 2|1)Enter any four digit value for mortgage amount | User should be able to see that entered value is displayed under Mortgage amount |
+| 2|interest rate=0|1)Enter any four digit value for mortgage amount | User should be able to see that entered value is displayed under Mortgage amount |
 | |2)Enter '0' for interest rate | User should be able to see that '0' is displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 2 and  displayed  |
-| 3|1)Enter '0' for mortgage amount | User should be able to see that '0' is displayed under Mortgage amount |
+| 3|mortgage amount=0|1)Enter '0' for mortgage amount | User should be able to see that '0' is displayed under Mortgage amount |
 | |2)Enter any two digit for interest rate | User should be able to see entered value is displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 1 and  displayed  |
-| 4|1)Enter '0' for mortgage amount | User should be able to see that '0' is displayed under Mortgage amount |
+| 4|mortgage amount=0 & interest rate=0|1)Enter '0' for mortgage amount | User should be able to see that '0' is displayed under Mortgage amount |
 | |2)Enter '0' for interest rate | User should be able to see that '0' is displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 2 and  displayed  |
-| 5|1)Enter 4 digit negative value for mortgage amount | User should be able to see that positive value of the entered number is  displayed under Mortgage amount |
+| 5|mortgage amount= -ve & interest rate=-ve|1)Enter 4 digit negative value for mortgage amount | User should be able to see that positive value of the entered number is  displayed under Mortgage amount |
 | |2)Enter 2 digit negative value for interest rate | User should be able to see that positive value of the entered number is  displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 1 and  displayed  |
-| 6|1)Enter 4 digit negative value for mortgage amount | User should be able to see that positive value of the entered number is  displayed under Mortgage amount |
+| 6|mortgage amount= -ve & interest rate=+ve|1)Enter 4 digit negative value for mortgage amount | User should be able to see that positive value of the entered number is  displayed under Mortgage amount |
 | |2)Enter 2 digit positive value for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 1 and  displayed  |
-| 7|1)Enter  any 4 digit positive value for mortgage amount | User should be able to see that the entered number is  displayed under Mortgage amount |
+| 7|mortgage amount= +ve & interest rate=-ve|1)Enter  any 4 digit positive value for mortgage amount | User should be able to see that the entered number is  displayed under Mortgage amount |
 | |2)Enter any 2 digit negative value for interest rate | User should be able to see that the positive value of the entered number is  displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 1 and  displayed  |
-| 8|1)Enter  any 4 digit negative value for mortgage amount | User should be able to see that the positive value of the entered number is  displayed under Mortgage amount |
+| 8|mortgage amount= -ve & interest rate=0|1)Enter  any 4 digit negative value for mortgage amount | User should be able to see that the positive value of the entered number is  displayed under Mortgage amount |
 | |2)Enter '0' for interest rate | User should be able to see that '0' is  displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 2 and  displayed  |
-| 9|1)Enter  '0' for mortgage amount | User should be able to see that '0' is  displayed under Mortgage amount |
+| 9|mortgage amount= 0 & interest rate=-ve|1)Enter  '0' for mortgage amount | User should be able to see that '0' is  displayed under Mortgage amount |
 | |2)Enter any 2 digit negative value  for interest rate | User should be able to see that the positive value of the entered number is  displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 1 and  displayed  |
-| 10|1)Enter  one digit number for mortgage amount | User should be able to see that entered number is  displayed under Mortgage amount |
+| 10|mortgage amount < interest rate|1)Enter  one digit number for mortgage amount | User should be able to see that entered number is  displayed under Mortgage amount |
 | |2)Enter any four digit negative value  for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 1 and  displayed  |
