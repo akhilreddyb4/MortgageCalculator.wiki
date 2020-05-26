@@ -34,12 +34,23 @@ Formula for Total Mortgage Cost:
 1) When Annual Interest Rate!= 0
 
 Total Mortgage Cost = amount x monthlyRate x periodInMonths / (1 - Math.pow(1 + monthlyRate, -periodInMonths))
-where periodInMonths=periodInYearsx12
+where periodInMonths=periodInYears x 12
 monthlyRate=AnnualIntrestRate/1200
 
 2) When Annual Interest Rate =0
  
 Total Mortgage Cost= amount 
+
+Formula for Monthly Payments:
+1) When Annual Interest Rate!= 0
+
+Total Mortgage Cost = amount x monthlyRate x Math.pow(1 + monthlyRate, periodInMonths) / (Math.pow(1 + monthlyRate, periodInMonths) - 1);
+where periodInMonths=periodInYears x 12
+monthlyRate=AnnualIntrestRate/1200
+
+2) When Annual Interest Rate =0
+ 
+Total Mortgage Cost= amount  / periodInMonths where periodInMonths=periodInYears x 12
 
 | Test Case No|Test Step     | Expected Result |
 | ----| ------------- |-------------|
@@ -47,9 +58,10 @@ Total Mortgage Cost= amount
 | |2)Enter any two digit value for interest rate | User should be able to see that entered value is displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments value are calculated according to Formula 1 and  displayed  |
-| |3)Select any value for the mortgage period  | User should be able to see that slected value is displayed under Interest rate |
-| 2|1)Open Google Mortgage calculator application and Click on Maximum loan tab  | User should be able to see that Maximum loan Cost tab is selected and options only related to Maximum tab like Monthly payments,Interest rate, Mortgage period, Total cost of mortgage, borrow amount are displayed  |
-
+| 2|1)Enter any four digit value for mortgage amount | User should be able to see that entered value is displayed under Mortgage amount |
+| |2)Enter '0' for interest rate | User should be able to see that 0 is displayed under Interest rate |
+| |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| |  | Values for total cost mortgage according to Formula 2 should  be and monthly payments value are calculated according to Formula 1 and  displayed  |
 
 
 Test Scenario 4: Check the functionality of Maximum loan
