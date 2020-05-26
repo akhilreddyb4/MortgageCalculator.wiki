@@ -11,7 +11,7 @@ Precondition: Given a user with Chrome browser
 | Test Step     | Expected Result |
 | ----------------| ------------- |
 | 1)Open Google.com on chrome browser and click on enter  | User should be able to see google home page with a search bar  |
-|   | Content Cell  |
+| 2)Enter "Google Mortgage Calculator" in the search bar and click on google search button | User should be able to see Mortgage Calculator application on the screen|
 
 Test Scenario 2: Check whether the Monthly cost tab  and Maximum Loan is displayed
 Given a user with Chrome browser
