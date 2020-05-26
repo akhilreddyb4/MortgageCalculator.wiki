@@ -9,7 +9,7 @@ Precondition: Given a user with Chrome browser
 | 1|1)Open chrome browser and enter "Google.com"in the top search bar and click on enter  | User should be able to see google home page with a search bar  |
 | | 2)Enter "Google Mortgage Calculator" in the search bar and click on google search button | User should be able to see Mortgage Calculator application on the screen|
 
-**Test Scenario 2: Check whether the Monthly cost tab  and Maximum Loan is displayed**
+**Test Scenario 2: Check whether the Monthly cost and Maximum loan tabs are displayed**
 
 Precondition: Given a user with Chrome browser
 
@@ -91,7 +91,7 @@ Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 1
 
 **Test Scenario 4: Check the functionality of Maximum loan**
 
-Precondition: User is on Google Mortgage application on chrome browser on Maximum Loan tab
+Precondition: Given a user  with Chrome browser is on Google Mortgage application Maximum Loan tab
 
 Formula for Total Mortgage Cost:
 
