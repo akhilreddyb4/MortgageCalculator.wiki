@@ -2,13 +2,27 @@ Welcome to the MortgageCalculator wiki!
 
 Test Scenario 1: Check whether the Mortgage Calculator is displayed
 
+Given a user with Chrome browser
+When user opens google.com and type "Google Mortgage Calculator" in the search bar
+and clicks on Google search button
+Then Mortgage Calculator should be displayed
+
 | Test Case Name  | Test Step     | Expected Result |
 | ----------------| ------------- |-----------------|
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 Test Scenario 2: Check whether the Monthly cost tab  and Maximum Loan is displayed
+Given a user with Chrome browser
+When user opens google.com and type "Google Mortgage Calculator" in the search bar
+and clicks on Google search button
+Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calculator 
 
 Test Scenario 3: Check the functionality of Monthly cost
+Given a user with Chrome browser on Google Mortgage calculator
+When user opens google.com and type "Google Mortgage Calculator" in the search bar
+and clicks on Google search button
+Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calculator 
+
 
 Test Scenario 4: Check the functionality of Maximum loan
