@@ -118,8 +118,7 @@ Borrow Amount == monthlyPaymentAmount  x  periodInMonths where periodInMonths=pe
 | 2|Interest rate=0|1)Enter any four digit value for monthly payment | User should be able to see that entered value is displayed under Monthly payments |
 | ||2)Enter '0' for interest rate | User should be able to see that '0' is displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
-| | | | Values for total cost mortgage should be  calculated according to respective Formula 1 and borrow amount 
- should be calculated according to respective Formula 2 and displayed accordingly  |
+| | | | Values for total cost mortgage should be  calculated according to respective Formula 1 and borrow amount should be calculated according to respective Formula 2 and displayed accordingly  |
 | 3|Monthly payment amount= 0|1)Enter '0' for monthly payment | User should be able to see that '0' is displayed under Monthly payments |
 | ||2)Enter any two digit for interest rate | User should be able to see entered value is displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
@@ -127,8 +126,7 @@ Borrow Amount == monthlyPaymentAmount  x  periodInMonths where periodInMonths=pe
 | 4|Monthly payment = 0 & Interest rate= 0|1)Enter '0' for monthly payment | User should be able to see that '0' is displayed under Monthly payments |
 | ||2)Enter '0' for interest rate | User should be able to see that '0' is displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
-| | | | Values for total cost mortgage should be  calculated according to respective Formula 1 and borrow amount 
- should be calculated according to respective Formula 2 and displayed accordingly |
+| | | | Values for total cost mortgage should be  calculated according to respective Formula 1 and borrow amount should be calculated according to respective Formula 2 and displayed accordingly |
 | 5|Monthly payment= -ve & Interest rate= -ve|1)Enter 4 digit negative value for monthly payment | User should be able to see that positive value of the entered number is  displayed under Monthly payments |
 | ||2)Enter 2 digit negative value for interest rate | User should be able to see that positive value of the entered number is  displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
@@ -144,8 +142,7 @@ Borrow Amount == monthlyPaymentAmount  x  periodInMonths where periodInMonths=pe
 | 8|Monthly payment= -ve & Interest rate= 0|1)Enter  any 4 digit negative value for monthly payment | User should be able to see that the positive value of the entered number is  displayed under Monthly payments |
 | ||2)Enter '0' for interest rate | User should be able to see that '0' is  displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
-| | | | Values for total cost mortgage should be  calculated according to respective Formula 1 and borrow amount 
- should be calculated according to respective Formula 2 and displayed accordingly |
+| | | | Values for total cost mortgage should be  calculated according to respective Formula 1 and borrow amount should be calculated according to respective Formula 2 and displayed accordingly |
 | 9|Monthly payment= 0 & Interest rate= -ve|1)Enter  '0' for monthly payment | User should be able to see that '0' is  displayed under Monthly payments |
 | ||2)Enter any 2 digit negative value  for interest rate | User should be able to see that the positive value of the entered number is  displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
