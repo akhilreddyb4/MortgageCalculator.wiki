@@ -10,8 +10,8 @@ Then Mortgage Calculator should be displayed
 Precondition: Given a user with Chrome browser
 | Test Step     | Expected Result |
 | ----------------| ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Open Google.com on chrome browser and click on enter  | User should be able to see google home page with a search bar  |
+|   | Content Cell  |
 
 Test Scenario 2: Check whether the Monthly cost tab  and Maximum Loan is displayed
 Given a user with Chrome browser
