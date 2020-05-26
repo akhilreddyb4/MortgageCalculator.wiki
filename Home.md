@@ -46,7 +46,7 @@ Total Mortgage Cost= amount
 | 1|1)Enter any four digit value for mortgage amount | User should be able to see that entered value is displayed under Mortgage amount |
 | |2)Enter any two digit value for interest rate | User should be able to see that entered value is displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
-| |  | User should be able to see that total cost mortgage and monthly payments value are calculated acoording to Formula 1 and  displayed  |
+| |  | Values for total cost mortgage and monthly payments value are calculated according to Formula 1 and  displayed  |
 | |3)Select any value for the mortgage period  | User should be able to see that slected value is displayed under Interest rate |
 | 2|1)Open Google Mortgage calculator application and Click on Maximum loan tab  | User should be able to see that Maximum loan Cost tab is selected and options only related to Maximum tab like Monthly payments,Interest rate, Mortgage period, Total cost of mortgage, borrow amount are displayed  |
 
