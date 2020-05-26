@@ -1,6 +1,6 @@
 Welcome to the MortgageCalculator wiki!
 
-Test Scenario 1: Check whether the Mortgage Calculator is displayed
+**Test Scenario 1: Check whether the Mortgage Calculator is displayed**
 
 Given a user with Chrome browser
 When user opens google.com and type "Google Mortgage Calculator" in the search bar
