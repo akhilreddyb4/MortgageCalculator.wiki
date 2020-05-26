@@ -9,7 +9,7 @@ Then Mortgage Calculator should be displayed
 
 Precondition: Given a user with Chrome browser
 | Test Step     | Expected Result |
-| ----------------| ------------- |-----------------|
+| ----------------| ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
