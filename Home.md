@@ -97,15 +97,12 @@ Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 1
 
 
 
-Test Scenario 4: Check the functionality of Maximum loan
-Given a user with Chrome browser on Google Mortgage calculator
-When user opens google.com and type "Google Mortgage Calculator" in the search bar
-and clicks on Google search button
-Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calculator 
+**Test Scenario 4: Check the functionality of Maximum loan**
+Precondition: User is on Google Mortgage application on chrome browser on Maximum Loan tab
 
 Formula for Total Mortgage Cost:
 
-1)Total Mortgage Cost = amount x periodInMonths
+1) Total Mortgage Cost = amount x periodInMonths
 where periodInMonths = periodInYears x 12
 
 Formula for Borrow Amount:
