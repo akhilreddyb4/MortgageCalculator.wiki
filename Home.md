@@ -44,13 +44,13 @@ Total Mortgage Cost= amount
 Formula for Monthly Payments:
 1) When Annual Interest Rate!= 0
 
-Total Mortgage Cost = amount x monthlyRate x Math.pow(1 + monthlyRate, periodInMonths) / (Math.pow(1 + monthlyRate, periodInMonths) - 1);
+Monthly payment = amount x monthlyRate x Math.pow(1 + monthlyRate, periodInMonths) / (Math.pow(1 + monthlyRate, periodInMonths) - 1);
 where periodInMonths=periodInYears x 12
 monthlyRate=AnnualIntrestRate/1200
 
 2) When Annual Interest Rate =0
  
-Total Mortgage Cost= amount  / periodInMonths where periodInMonths=periodInYears x 12
+Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 12
 
 | Test Case No|Test Step     | Expected Result |
 | ----| ------------- |-------------|
