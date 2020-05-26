@@ -62,6 +62,11 @@ Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 1
 | |2)Enter '0' for interest rate | User should be able to see that '0' is displayed under Interest rate |
 | |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
 | |  | Values for total cost mortgage and monthly payments are calculated according to Formula 2 and  displayed  |
+| 3|1)Enter '0' for mortgage amount | User should be able to see that '0' is displayed under Mortgage amount |
+| |2)Enter any two digit for interest rate | User should be able to see entered value is displayed under Interest rate |
+| |3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| |  | Values for total cost mortgage and monthly payments are calculated according to Formula 1 and  displayed  |
+
 
 
 Test Scenario 4: Check the functionality of Maximum loan
