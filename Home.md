@@ -3,7 +3,7 @@ Welcome to the MortgageCalculator wiki!
 Test Scenario 1: Check whether the Mortgage Calculator is displayed
 
 | Test Case Name  | Test Step     | Expected Result |
-| ----------------| ------------- |
+| ----------------| ------------- |-----------------|
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
