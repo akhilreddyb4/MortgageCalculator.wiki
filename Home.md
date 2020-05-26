@@ -98,3 +98,66 @@ Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 1
 
 
 Test Scenario 4: Check the functionality of Maximum loan
+Given a user with Chrome browser on Google Mortgage calculator
+When user opens google.com and type "Google Mortgage Calculator" in the search bar
+and clicks on Google search button
+Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calculator 
+
+Formula for Total Mortgage Cost:
+
+1)Total Mortgage Cost = amount x periodInMonths
+where periodInMonths = periodInYears x 12
+
+Formula for Borrow Amount:
+1) When Annual Interest Rate!= 0
+
+Borrow Amount = monthlyPaymentAmount x ((Math.pow(1 + monthlyRate, periodInMonths)) - 1) / (monthlyRate x Math.pow(1 + monthlyRate, periodInMonths));
+where periodInMonths=periodInYears x 12
+monthlyRate=AnnualIntrestRate/1200
+
+2) When Annual Interest Rate =0
+ 
+Borrow Amount == monthlyPaymentAmount  x  periodInMonths where periodInMonths=periodInYears x 12
+
+| Test Case No|Test Case Description |Test Step     | Expected Result |
+| ----| ------------- |-------------| ------------- |
+| 1|Monthly payment > Interest rate|1)Enter any four digit value for monthly payment | User should be able to see that entered value is displayed under Monthly payments |
+| ||2)Enter any two digit value for interest rate | User should be able to see that entered value is displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| | | | Values for total cost mortgage , borrow amount are calculated according to Formula 1 and are displayed accordingly  |
+| 2|Interest rate=0|1)Enter any four digit value for monthly payment | User should be able to see that entered value is displayed under Monthly payments |
+| ||2)Enter '0' for interest rate | User should be able to see that '0' is displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| ||  | Values for total cost mortgage is calculated according to Formula 1 and borrow amount is calculated according to Formula 2 and are displayed accordingly  |
+| 3|Monthly payment amount= 0|1)Enter '0' for monthly payment | User should be able to see that '0' is displayed under Monthly payments |
+| ||2)Enter any two digit for interest rate | User should be able to see entered value is displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| ||  | Values for total cost mortgage , borrow amount are calculated according to Formula 1 and are displayed accordingly  |
+| 4|Monthly payment = 0 & Interest rate= 0|1)Enter '0' for monthly payment | User should be able to see that '0' is displayed under Monthly payments |
+| ||2)Enter '0' for interest rate | User should be able to see that '0' is displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| | | | Values for total cost mortgage is calculated according to Formula 1 and borrow amount is calculated according to Formula 2 and are displayed accordingly |
+| 5|Monthly payment= -ve & Interest rate= -ve|1)Enter 4 digit negative value for monthly payment | User should be able to see that positive value of the entered number is  displayed under Monthly payments |
+| ||2)Enter 2 digit negative value for interest rate | User should be able to see that positive value of the entered number is  displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| ||  | Values for total cost mortgage , borrow amount are calculated according to Formula 1 and are displayed accordingly  |
+| 6|Monthly payment= -ve & Interest rate= +ve|1)Enter 4 digit negative value for monthly payment | User should be able to see that positive value of the entered number is  displayed under Monthly payments |
+| ||2)Enter 2 digit positive value for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| | | |Values for total cost mortgage , borrow amount are calculated according to Formula 1 and are displayed accordingly |
+| 7|Monthly payment= +ve & Interest rate= -ve|1)Enter  any 4 digit positive value for monthly payment | User should be able to see that the entered number is  displayed under Monthly payments |
+| ||2)Enter any 2 digit negative value for interest rate | User should be able to see that the positive value of the entered number is  displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| | | | Values for total cost mortgage , borrow amount are calculated according to Formula 1 and are displayed accordingly  |
+| 8|Monthly payment= -ve & Interest rate= 0|1)Enter  any 4 digit negative value for monthly payment | User should be able to see that the positive value of the entered number is  displayed under Monthly payments |
+| ||2)Enter '0' for interest rate | User should be able to see that '0' is  displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| ||  | Values for total cost mortgage is calculated according to Formula 1 and borrow amount is calculated according to Formula 2 and are displayed accordingly |
+| 9|Monthly payment= 0 & Interest rate= -ve|1)Enter  '0' for monthly payment | User should be able to see that '0' is  displayed under Monthly payments |
+| ||2)Enter any 2 digit negative value  for interest rate | User should be able to see that the positive value of the entered number is  displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| | | | Values for total cost mortgage , borrow amount are calculated according to Formula 1 and are displayed accordingly  |
+| 10|Monthly payment < Interest rate|1)Enter  one digit number for monthly payment | User should be able to see that entered number is  displayed under Monthly payments |
+| ||2)Enter any four digit negative value  for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
+| ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
+| | | | Values for total cost mortgage , borrow amount are calculated according to Formula 1 and are displayed accordingly |
