@@ -21,7 +21,7 @@ Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calcu
 
 | Test Case No|Test Step     | Expected Result |
 | ----| ------------- |-------------|
-| 1|1)Enter "Google Mortgage Calculator" in the google search bar and click on google search button  | User should be able to see Mortgage Calculator application on the screen and Monthly Cost tab is selected by default |
+| 1|1)Enter "Google Mortgage Calculator" in the google search bar and click on google search button  | User should be able to see Mortgage Calculator application on the screen and Monthly Cost tab is selected by default and  |
 | | | User should be able to see Mortgage Calculator application on the screen|
 
 Test Scenario 3: Check the functionality of Monthly cost
