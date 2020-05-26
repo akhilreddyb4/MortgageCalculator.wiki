@@ -110,7 +110,7 @@ monthlyRate=AnnualIntrestRate/1200
 Borrow Amount == monthlyPaymentAmount  x  periodInMonths where periodInMonths=periodInYears x 12
 
 | Test Case No|Test Case Description |Test Step     | Expected Result |
-| ----| ------------- |-------------| ------------- |
+|----| ------------- |-------------| ------------- |
 | 1|Monthly payment > Interest rate|1)Enter any four digit value for monthly payment | User should be able to see that entered value is displayed under Monthly payments |
 | ||2)Enter any two digit value for interest rate | User should be able to see that entered value is displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Interest rate |
