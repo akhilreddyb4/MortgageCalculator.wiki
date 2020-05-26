@@ -7,7 +7,8 @@ When user opens google.com and type "Google Mortgage Calculator" in the search b
 and clicks on Google search button
 Then Mortgage Calculator should be displayed
 
-| Test Case Name  | Test Step     | Expected Result |
+Precondition: Given a user with Chrome browser
+| Test Step     | Expected Result |
 | ----------------| ------------- |-----------------|
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
