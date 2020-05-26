@@ -22,7 +22,7 @@ Then Monthly cost tab and Maximum loan tab should be displayed in Mortgage Calcu
 | Test Case No|Test Step     | Expected Result |
 | ----| ------------- |-------------|
 | 1|1)Enter "Google Mortgage Calculator" in the google search bar and click on google search button  | User should be able to see Mortgage Calculator application on the screen and Monthly Cost tab is selected by default and options like Mortgage amount,Interest rate, Mortgage period,Total cost of mortgage, monthly payments are displayed |
-| 2|1)Open Google Mortgage calculator application and Click on Maximum loan tab  | User should be able to see that Monthly Cost tab is selected and options like Monthly payments,Interest rate, Mortgage period, Total cost of mortgage, borrow amount are displayed  |
+| 2|1)Open Google Mortgage calculator application and Click on Maximum loan tab  | User should be able to see that Maximum loan Cost tab is selected and options like Monthly payments,Interest rate, Mortgage period, Total cost of mortgage, borrow amount are displayed  |
 
 Test Scenario 3: Check the functionality of Monthly cost
 Given a user with Chrome browser on Google Mortgage calculator
