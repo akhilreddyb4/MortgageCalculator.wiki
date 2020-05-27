@@ -83,7 +83,7 @@ Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 1
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Mortgage Period |
 | | | | Values for total cost mortgage and monthly payments should be calculated according to their respective Formula 1 and  displayed accordingly |
 | 10|Mortgage amount < Interest rate|1)Enter  one digit number for mortgage amount | User should be able to see that entered number is  displayed under Mortgage amount |
-| ||2)Enter any four digit negative value  for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
+| ||2)Enter any four digit value  for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Mortgage Period |
 | | | | Values for total cost mortgage and monthly payments should be calculated according to their respective Formula 1 and  displayed accordingly  |
 
@@ -148,6 +148,6 @@ Borrow Amount == monthlyPaymentAmount  x  periodInMonths where periodInMonths=pe
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Mortgage Period |
 | | | | Values for total cost mortgage , borrow amount should be calculated according to their respective Formula 1 and displayed accordingly  |
 | 10|Monthly payment < Interest rate|1)Enter  one digit number for monthly payment | User should be able to see that entered number is  displayed under Monthly payments |
-| ||2)Enter any four digit negative value  for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
+| ||2)Enter any four digit value  for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Mortgage Period |
 | | | | Values for total cost mortgage , borrow amount should be calculated according to their respective Formula 1 and displayed accordingly |
