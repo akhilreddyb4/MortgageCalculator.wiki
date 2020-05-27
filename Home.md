@@ -1,5 +1,7 @@
 Welcome to the MortgageCalculator wiki!
 
+Below are the test scenarios for verifying the functionality of Google Mortgage Calculator application
+
 **Test Scenario 1: Check whether the Mortgage Calculator is displayed**
 
 Precondition: Given a user with Chrome browser
