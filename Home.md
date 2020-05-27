@@ -87,6 +87,7 @@ Monthly payment= amount  / periodInMonths where periodInMonths=periodInYears x 1
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Mortgage Period |
 | | | | Values for total cost mortgage and monthly payments should be calculated according to their respective Formula 1 and  displayed accordingly  |
 
+->Test cases with more digit values for mortgage amount and interest rate can also be added 
 
 
 **Test Scenario 4: Check the functionality of Maximum loan**
@@ -151,3 +152,5 @@ Borrow Amount == monthlyPaymentAmount  x  periodInMonths where periodInMonths=pe
 | ||2)Enter any four digit value  for interest rate | User should be able to see that the entered number is  displayed under Interest rate |
 | ||3)Select any value for the mortgage period  | User should be able to see that selected value is displayed under Mortgage Period |
 | | | | Values for total cost mortgage , borrow amount should be calculated according to their respective Formula 1 and displayed accordingly |
+
+->Test cases with more digit values for monthly payments and interest rate can also be added 
